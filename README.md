@@ -4,7 +4,7 @@
 
 仓库里有两类东西：
 
-- **原创技能**：标题钩子、X 原创运营、成品打分、五平台说明书、扁平视觉规范。这几份是这个仓库真正要维护的。
+- **原创技能**：标题钩子、X 热点选题、X 原创运营、成品打分、五平台说明书、扁平视觉规范。这几份是这个仓库真正要维护的。
 - **第三方官方技能**：MoneyPrinterTurbo、Scrapling、dsh-superagent。文件按原项目收录，版权归原作者。
 
 X 相关流程默认只出草稿。Agent 不代发、不自动发帖；打分的人和写稿的人必须分开。
@@ -14,6 +14,7 @@ X 相关流程默认只出草稿。Agent 不代发、不自动发帖；打分的
 | 技能 | 解决什么问题 | 路径 | 主要产出 |
 |---|---|---|---|
 | [viral-title-hooks](skills/viral-title-hooks) | 标题写成说明书腔、弱钩、关键词堆砌 | [`skills/viral-title-hooks`](skills/viral-title-hooks) | 套用对标句式后的主标题 / 封面大字候选 |
+| [x-hot-topic-scout](skills/x-hot-topic-scout) | X 选题靠感觉，热点数字对不上来源 | [`skills/x-hot-topic-scout`](skills/x-hot-topic-scout) | 过门槛的热点选题 + 每题 3 个开头 |
 | [x-original-content-ops](skills/x-original-content-ops) | X 帖、串推、Articles 容易踩原创与合规红线 | [`skills/x-original-content-ops`](skills/x-original-content-ops) | 原创自查清单 + 可交给本人发布的草稿 |
 | [content-scorecard](skills/content-scorecard) | 出稿人自己给自己打分，问题看不出来 | [`skills/content-scorecard`](skills/content-scorecard) | 一票否决结果 + 五项加权分（满分 10，低于 8 打回） |
 | [platform-playbooks](skills/platform-playbooks) | 同一篇稿直接复制到抖音 / 公众号 / 头条 / 视频号 / X | [`skills/platform-playbooks`](skills/platform-playbooks) | 按平台改过的结构、标题、封面和发布前检查 |
@@ -35,6 +36,8 @@ cd ai-creator-skills
 
 三套工作流需要这 6 个目录：`viral-title-hooks`、`x-original-content-ops`、`content-scorecard`、`platform-playbooks`、`flat-ui-design-system`、`moneyprinterturbo`。每个目录里都要有 `SKILL.md`，参考文件和脚本要一起复制。
 
+找 X 热点选题时，再装 `x-hot-topic-scout`。它写开头时会加载 `viral-title-hooks`，两个一起复制。
+
 ### Claude Code
 
 ```bash
@@ -42,6 +45,7 @@ mkdir -p ~/.claude/skills
 cp -r skills/viral-title-hooks skills/x-original-content-ops skills/content-scorecard \
   skills/platform-playbooks skills/flat-ui-design-system skills/moneyprinterturbo \
   ~/.claude/skills/
+cp -r skills/x-hot-topic-scout ~/.claude/skills/
 ```
 
 只给当前项目用，把目标改成项目里的 `.claude/skills/`。装好后在对话里输入 `/skills` 确认能看到这些名字。
@@ -53,6 +57,7 @@ mkdir -p ~/.cursor/skills
 cp -r skills/viral-title-hooks skills/x-original-content-ops skills/content-scorecard \
   skills/platform-playbooks skills/flat-ui-design-system skills/moneyprinterturbo \
   ~/.cursor/skills/
+cp -r skills/x-hot-topic-scout ~/.cursor/skills/
 ```
 
 只给当前项目用，复制到项目里的 `.cursor/skills/` 或 `.agents/skills/`。Cursor 也会读取 `~/.claude/skills/`。
@@ -66,6 +71,7 @@ mkdir -p ~/.agents/skills
 cp -r skills/viral-title-hooks skills/x-original-content-ops skills/content-scorecard \
   skills/platform-playbooks skills/flat-ui-design-system skills/moneyprinterturbo \
   ~/.agents/skills/
+cp -r skills/x-hot-topic-scout ~/.agents/skills/
 ```
 
 如果工具文档写了别的路径，以那个工具为准。复制时保持「一个技能一个文件夹，文件夹里直接放 `SKILL.md`」。
@@ -189,6 +195,7 @@ Scrapling 还要先装库本身，见 [skills/scrapling/README.md](skills/scrapl
 
 ## 关注作者
 
+- Andy Zhang（Andy）
 - X：[@andyzhang123199](https://x.com/andyzhang123199)
 
 ## 许可
