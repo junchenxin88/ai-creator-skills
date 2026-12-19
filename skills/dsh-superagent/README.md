@@ -22,3 +22,9 @@ dsh-superagent 是 DeepSeek 发布的研究原型：面向单个 GitHub 仓库�
 ```bash
 git clone https://github.com/deepseek-ai/dsh-superagent-prototype.git
 ```
+
+若只想把 Skill 文件放进 Claude Code，需要把子目录摊平，因为 `SKILL.md` 不在 `dsh-superagent/` 这一层：
+```bash
+cp -r skills/dsh-superagent/dsh-superagent-feishu skills/dsh-superagent/dsh-superagent-github ~/.claude/skills/
+```
+Cursor 可以递归发现嵌套的 `SKILL.md`，但仍需原 bundle 提供的工具才能真正跑起来。

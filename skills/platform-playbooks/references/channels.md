@@ -28,6 +28,6 @@
 - [ ] 话题标签 2–3 个，取 #AI #实体店 一类。经验做法，待复盘验证
 
 ## 四、发布时段
-- 7–9 点、12–13 点、20–22 点（台北/北京时间）——**作者经验，非官方**：P1 https://pandatalk8.com/blog/%E8%A7%86%E9%A2%91%E5%8F%B7-ai-%E5%8D%9A%E4%B8%BB-%E8%B5%B7%E5%8F%B7 、P4 https://www.tixiaolu.com/posts/ai-wechat-channel-2026/ （见 视频号运营/首批选题与脚本_v1.md）。待复盘验证。
+- 7–9 点、12–13 点、20–22 点（台北/北京时间）——**作者经验，非官方**：P1 https://pandatalk8.com/blog/%E8%A7%86%E9%A2%91%E5%8F%B7-ai-%E5%8D%9A%E4%B8%BB-%E8%B5%B7%E5%8F%B7 、P4 https://www.tixiaolu.com/posts/ai-wechat-channel-2026/ 。待复盘验证。
 - 发布后 10 分钟内转发朋友圈 + 客户群；当天回复全部评论。
 - 每周记录一次视频号助手数据：关注数，以及各条的推荐播放和好友播放占比；按画风 ②/③ 分别记录。

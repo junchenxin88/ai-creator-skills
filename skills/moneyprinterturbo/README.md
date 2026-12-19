@@ -21,9 +21,13 @@
 
 ## 安装 Skill
 ```bash
-cp -r skills/moneyprinterturbo ~/.claude/skills/
+git clone https://github.com/junchenxin88/ai-creator-skills.git
+cp -r ai-creator-skills/skills/moneyprinterturbo ~/.claude/skills/
+# Cursor：~/.cursor/skills/ ；其他 Agent：~/.agents/skills/
 ```
 之后对 Agent 说「用 MoneyPrinterTurbo 生成一个主题为 xxx 的视频」即可。
+
+和本仓库其他技能一起用时：先用 `platform-playbooks` 把长文改成口播稿，确认口播稿后再让本技能生成竖屏视频。缺 API Key 时先停在口播稿，不要假装已经出片。本目录 `SKILL.md` 与 `mpt_agent.py` 保持官方原文。
 
 ## 手动部署（以原仓库 README 为准）
 **方式一：Docker（官方当前默认推荐 `docker-compose.release.yml`，直接拉取预构建镜像 `ghcr.io/harry0703/moneyprinterturbo:latest`）**

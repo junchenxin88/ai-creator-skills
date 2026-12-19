@@ -17,7 +17,9 @@ Scrapling 是一个 Python 网页抓取库，把 HTTP 请求、隐身/无头浏�
 2. 安装 Skill，任选其一：
 ```bash
 # 从本仓库复制
-cp -r skills/scrapling ~/.claude/skills/
+git clone https://github.com/junchenxin88/ai-creator-skills.git
+cp -r ai-creator-skills/skills/scrapling ~/.claude/skills/
+# Cursor：~/.cursor/skills/ ；其他 Agent：~/.agents/skills/
 # 或官方方式（skills.sh）
 npx skills add D4Vinci/Scrapling --skill scrapling-official
 # 或 OpenClaw 的 Clawhub
